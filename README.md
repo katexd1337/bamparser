@@ -78,10 +78,7 @@ Older layouts (`bam\UserSettings` and `ControlSet001`) are used as fallbacks.
 ## Project layout
 
 ```text
-├── KATEXD1337_BAM_PARSER.cpp   Native host and registry reader
-├── KATEXD1337.html             Interface
-├── app.rc                      Embeds the interface into the executable
-├── build.bat                   Build script
+├── bamparser.exe Release
 └── docs/screenshots/
 ```
 
