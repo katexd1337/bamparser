@@ -15,9 +15,9 @@ A minimal Windows forensic utility for reading Background Activity Moderator (BA
 
 <br>
 
-<video src="assets/showcase.mp4" width="100%" controls autoplay muted loop>
-  Your browser does not support video playback.
-</video>
+## Showcase
+
+[▶ Watch BAM Parser Showcase](assets/showcase.mp4)
 
 </div>
 
