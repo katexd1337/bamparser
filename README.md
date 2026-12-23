@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=40&duration=2400&pause=1600&color=FFFFFF&center=true&vCenter=true&width=600&height=70&lines=KATEXD1337;BAM+PARSER">
@@ -17,7 +17,9 @@ A minimal Windows forensic utility for reading Background Activity Moderator (BA
 
 ## Showcase
 
-[▶ Watch BAM Parser Showcase](assets/showcase.mp4)
+<video src="./assets/showcase.mp4" width="100%" controls>
+  Your browser does not support video playback.
+</video>
 
 </div>
 
@@ -80,8 +82,14 @@ Older layouts (`bam\UserSettings` and `ControlSet001`) are used as fallbacks.
 ## Project layout
 
 ```text
-├── bamparser.exe Release
-└── docs/screenshots/
+├── assets/
+│   └── showcase.mp4
+├── docs/
+│   └── screenshots/
+│       ├── details.png
+│       └── filter.png
+├── README.md
+└── bamparser.exe
 ```
 
 ## Forensic notes
