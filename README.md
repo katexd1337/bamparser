@@ -15,8 +15,6 @@ A minimal Windows forensic utility for reading Background Activity Moderator (BA
 
 <br>
 
-## Showcase
-
 https://github.com/user-attachments/assets/5a14a39d-135a-4f9d-b2b4-dd0dd7619910
 
 </div>
